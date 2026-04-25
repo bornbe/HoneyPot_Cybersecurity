@@ -1,0 +1,18 @@
+collector:
+  host: "0.0.0.0"       # Lắng nghe trên tất cả interface của Honeypot (192.168.1.29)
+  port: 9999
+
+vms:
+  - name: "VM3_USER(win)"   # Máy Victim Windows
+    ip: "192.168.1.10"
+  - name: "VM_WinSV2016"    # Máy Windows Server 2016
+    ip: "192.168.1.100"
+  - name: "VM1_c&c botnet"  # Máy Kali C&C tấn công
+    ip: "192.168.1.30"
+  - name: "VM2_Honeypot"    # Máy Honeypot (chính máy này)
+    ip: "192.168.1.29"
+
+logging:
+  directory: "../logs/"
+  format: "json"
+  max_size_mb: 50

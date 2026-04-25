@@ -1,0 +1,19 @@
+<Sysmon schemaversion="4.30">
+  <HashAlgorithms>md5,sha256</HashAlgorithms>
+  <EventFiltering>
+    <ProcessCreate onmatch="exclude" />
+    
+    <NetworkConnect onmatch="include">
+      <Image condition="begin with">C:\</Image>
+    </NetworkConnect>
+    
+    <FileCreate onmatch="include">
+      <TargetFilename condition="contains">Downloads</TargetFilename>
+      <TargetFilename condition="contains">Temp</TargetFilename>
+    </FileCreate>
+
+    <RegistryEvent onmatch="include">
+      <TargetObject condition="contains">CurrentVersion\Run</TargetObject>
+    </RegistryEvent>
+  </EventFiltering>
+</Sysmon>
