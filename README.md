@@ -1,4 +1,4 @@
-# HoneyPot_Cybersecurity
+# HoneyPot Cybersecurity
 Chào mọi Anh chị và người tôi là Nguyễn Tiến Đức sinh viên khoa an toàn thông tin.
 Post này tôi viết về đồ án của tôi chủ đề về công nghệ honeypot dùng để ghi log các thiết bị bị nhiễm botnet trong một domain công ty.
 Các công cụ liên quan gồm công cụ sysmon 1 công cụ ghi log thiết bị bị nhiễm bot để gữi thông tin về máy server honeyport.
